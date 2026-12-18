@@ -1,0 +1,131 @@
+:root {
+  --ff-ink: #18264a;
+  --ff-muted: #405274;
+  --ff-accent: #5346a1;
+  --ff-edge: rgba(255, 255, 255, .88);
+  --ff-glass: rgba(250, 253, 255, .64);
+  --ff-shadow: 0 10px 26px rgba(46, 64, 125, .11), inset 0 1px rgba(255, 255, 255, .82);
+  --ff-sky: radial-gradient(ellipse at 87% 8%, #e9beff 0%, transparent 34%),
+            radial-gradient(ellipse at 3% 78%, #ffd0ea 0%, transparent 39%),
+            radial-gradient(ellipse at 99% 83%, #c1baff 0%, transparent 34%),
+            linear-gradient(135deg, #b9dbf9 0%, #ddf6fb 55%, #d1e1ff 100%);
+}
+
+.stApp, body:has(.ff-dashboard) {
+  color: var(--ff-ink);
+  background: var(--ff-sky) fixed;
+}
+
+[data-testid="stHeader"] { background: transparent; }
+.stApp .block-container { max-width: 1180px; padding-top: 3.4rem; }
+.ff-dashboard { max-width: 1180px !important; margin: 0 auto !important; padding: 26px !important; }
+
+[class*="st-key-ff_"], .ff-dashboard .ff-glass {
+  background: var(--ff-glass) !important;
+  border: 1px solid var(--ff-edge) !important;
+  border-radius: 22px !important;
+  box-shadow: var(--ff-shadow);
+  backdrop-filter: blur(18px);
+  padding: 1rem 1.2rem !important;
+}
+
+.st-key-ff_header, .ff-dashboard .ff-hero {
+  background: linear-gradient(110deg, rgba(255,255,255,.85), rgba(238,242,255,.55)) !important;
+}
+.st-key-ff_header h1, .ff-dashboard .ff-hero h1 { letter-spacing: -.045em; }
+.st-key-ff_header [data-testid="stAlert"], .ff-dashboard .ff-hero blockquote {
+  border: 1px solid #c4b6ef;
+  background: rgba(231, 218, 255, .55);
+  color: #382b68;
+  border-radius: 12px;
+  margin-bottom: 0;
+}
+
+.stTabs [role="tablist"], .ff-dashboard [role="tablist"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  background: rgba(247, 251, 255, .55);
+  border: 1px solid var(--ff-edge);
+  border-radius: 16px;
+  padding: .3rem;
+  margin-bottom: .65rem;
+  box-shadow: var(--ff-shadow);
+}
+.ff-dashboard [role="tablist"] {
+  height: auto !important;
+  min-height: 3.35rem;
+  flex-shrink: 0;
+  overflow: visible !important;
+}
+.stTabs [role="tab"], .ff-dashboard [role="tab"] {
+  min-height: 2.65rem;
+  border: 1px solid transparent !important;
+  border-radius: 12px !important;
+  padding: .45rem .9rem !important;
+  color: var(--ff-muted) !important;
+  font-weight: 650;
+}
+.stTabs [role="tab"][aria-selected="true"], .ff-dashboard [role="tab"][aria-selected="true"] {
+  background: rgba(255,255,255,.92) !important;
+  border-color: #d4cef4 !important;
+  box-shadow: 0 4px 12px rgba(66, 55, 130, .13);
+  color: #423383 !important;
+}
+.stTabs [data-baseweb="tab-highlight"], .stTabs [data-baseweb="tab-border"] { display: none; }
+
+[data-testid="stMetricLabel"], .ff-dashboard .ff-kpi h3 {
+  color: var(--ff-muted) !important;
+}
+[data-testid="stMetricValue"], .ff-dashboard .ff-kpi strong {
+  color: var(--ff-ink);
+  font-variant-numeric: tabular-nums;
+}
+.ff-dashboard .ff-kpi p { margin: .32rem 0 !important; }
+.ff-dashboard .ff-kpi strong { font-size: 1.65rem; line-height: 1.25; }
+.ff-dashboard .ff-kpi h3 { margin: 0; font-size: .90rem; letter-spacing: .01em; }
+.gradio-container:has(.ff-dashboard) { background: var(--ff-sky) fixed !important; }
+.ff-dashboard .ff-controls { position: relative; z-index: 10; }
+.ff-dashboard .ff-glass .ff-glass {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none;
+  backdrop-filter: none;
+  padding: 0 !important;
+}
+.ff-dashboard .tabitem { background: transparent !important; }
+.ff-dashboard .tabitem { border: none !important; padding: 0 !important; }
+.ff-dashboard {
+  color-scheme: light;
+  color: var(--ff-ink);
+}
+.ff-dashboard .ff-glass :is(h1, h2, h3, p, strong) { color: var(--ff-ink); }
+.ff-dashboard .ff-hero blockquote strong { color: #382b68; }
+.ff-dashboard .ff-evaluation > * { background: transparent; }
+.ff-metrics-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--ff-ink);
+  font-variant-numeric: tabular-nums;
+}
+.ff-metrics-table :is(th, td) {
+  padding: .6rem .75rem;
+  text-align: left;
+  border-bottom: 1px solid #d1dcef;
+}
+.ff-metrics-table th {
+  background: #e9e9fc;
+  color: #322961;
+}
+.ff-metrics-table td { background: #f7faff; }
+.ff-metrics-table :is(th, td):not(:first-child) {
+  text-align: right;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .stApp .block-container { padding-top: 3rem; }
+  .ff-dashboard { padding: 12px !important; }
+  [class*="st-key-ff_"], .ff-dashboard .ff-glass { padding: .8rem !important; }
+  .ff-metrics-table :is(th, td) { padding: .5rem .3rem; }
+}
