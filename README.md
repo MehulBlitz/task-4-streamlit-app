@@ -1,9 +1,4 @@
 
-
-
-
-
-
 ---
 title: FinanceForecaster
 colorFrom: blue
