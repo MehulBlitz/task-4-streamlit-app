@@ -1,13 +1,4 @@
 
----
-title: FinanceForecaster
-colorFrom: blue
-colorTo: purple
-sdk: gradio
-sdk_version: "6.33.0"
-python_version: "3.12"
-app_file: gradio_app.py
----
 
 # FinanceForecaster · Task 4
 
