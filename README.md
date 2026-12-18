@@ -1,3 +1,9 @@
+
+
+
+
+
+
 ---
 title: FinanceForecaster
 colorFrom: blue
@@ -12,6 +18,11 @@ app_file: gradio_app.py
 
 FinanceForecaster turns the Week 2 crossover analysis and the Week 3 next-day forecasting exercise into an interactive dashboard for Apple (AAPL), Microsoft (MSFT), and NVIDIA (NVDA).
 
+************************************************************************************************************************************************************
+
+https://github.com/user-attachments/assets/026c3c48-6010-4c8c-af87-c4965ac50f87
+
+************************************************************************************************************************************************************
 **Not financial advice. For educational purposes only.**
 
 ## Run Streamlit locally
